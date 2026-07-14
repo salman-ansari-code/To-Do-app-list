@@ -1,0 +1,137 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+
+body{
+    background: #0F172A;
+    display: flex;
+    justify-content: center;
+    padding: 30px;
+}
+
+.container{
+    width: 500px;
+    background:#CBD5E1;
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.25);
+}
+h1{
+    text-align:center;
+    margin-bottom:10px;
+}
+
+p{
+    text-align:center;
+    color:gray;
+    margin-bottom:20px;
+}
+
+form{
+    display:flex;
+    gap:10px;
+}
+
+form input{
+    flex:1;
+    padding:10px;
+    border:1px solid #ccc;
+    border-radius:5px;
+}
+
+.btn{
+    padding:10px 15px;
+    border:none;
+    background:royalblue;
+    color:white;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+.btn:hover{
+    background:blue;
+}
+
+.controls{
+    margin:15px 0;
+}
+
+#search-input{
+    width:100%;
+    padding:10px;
+    border:1px solid #ccc;
+    border-radius:5px;
+}
+
+.filters{
+    margin-top:10px;
+    display:flex;
+    gap:10px;
+}
+
+.filter{
+    padding:8px 12px;
+    border:none;
+    background:#ddd;
+    cursor:pointer;
+    border-radius:5px;
+}
+
+.filter.active{
+    background:royalblue;
+    color:white;
+}
+
+#task-list{
+    list-style:none;
+}
+
+.task{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:#f8f8f8;
+    padding:10px;
+    margin-top:10px;
+    border-radius:5px;
+}
+
+.task.completed span{
+    text-decoration:line-through;
+    color:gray;
+}
+
+.task button{
+    margin-left:5px;
+    padding:5px 10px;
+    border:none;
+    border-radius:4px;
+    cursor:pointer;
+}
+
+.edit{
+    background:orange;
+    color:white;
+}
+
+.delete{
+    background:red;
+    color:white;
+}
+
+.footer{
+    margin-top:20px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+#empty-state{
+    text-align:center;
+    color:gray;
+    margin-top:20px;
+}
